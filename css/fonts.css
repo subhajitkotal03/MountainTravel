@@ -1,0 +1,24 @@
+:root {
+  --bg-page: #eef3f2;
+  --bg-band: #dde7e5;
+  --bg-deep: #061e22;
+  --ink-primary: #10262a;
+  --ink-muted: #374c4f;
+  --ink-on-dark-muted: #c7d6d3;
+  --accent-bronze: #734d10;
+  --font-sans: "Segoe UI", "Trebuchet MS", system-ui, -apple-system, sans-serif;
+  --font-serif: Georgia, "Palatino Linotype", "Book Antiqua", serif;
+}
+
+::selection {
+  background: #e7b755;
+  color: #061e22;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #e7b755;
+  outline-offset: 2px;
+}
